@@ -14,3 +14,4 @@ Proje Google Colab üzerinde L4 GPU kullanılarak geliştirilmiştir.
 
 ## 📊 Eğitim Metrikleri
 Eğitim WandB üzerinden takip edilmiştir. Loss değeri 150 adımda 1.5'ten 0.5 seviyesine indirilmiştir.
+<img width="3160" height="1660" alt="W B Chart 15 01 2026 19_55_58" src="https://github.com/user-attachments/assets/4f8011b3-80e1-4945-9f19-d8f30150ae41" />
