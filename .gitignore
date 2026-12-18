@@ -1,0 +1,20 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Model ve vektör veritabanı çıktıları
+hukuk_lora_final/
+outputs/
+chroma_db/
+*.safetensors
+*.bin
+
+# Deney takibi
+wandb/
+
+# Gizli bilgiler
+.env
+kaggle.json

@@ -1,0 +1,17 @@
+# Proje Google Colab (L4 GPU) üzerinde geliştirildi.
+# Unsloth kurulumu için notebook'taki kurulum hücresini kullanın.
+torch
+transformers
+peft
+trl
+accelerate
+bitsandbytes
+datasets
+unsloth
+langchain-huggingface
+langchain-chroma
+chromadb
+sentence-transformers
+pandas
+google-generativeai
+gradio
